@@ -1,0 +1,25 @@
+# Fashion AI Classifier
+
+Deep learning image classification application using TensorFlow and Streamlit.
+
+## Technologies
+
+- Python
+- TensorFlow
+- Streamlit
+- NumPy
+
+Final Project Structure
+fashion_ai/
+│
+├── models/
+│   └── fashion_model.keras
+│
+├── src/
+│   └── train.py
+│
+├── app/
+│   └── app.py
+│
+├── requirements.txt
+├── README.md
